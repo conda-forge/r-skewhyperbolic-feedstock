@@ -3,7 +3,7 @@
 
 package:
   name: r-skewhyperbolic
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e64a548bc24157c0b0bfbd9c6f7629a85d911fc52a666a59da21553d71e2167e
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
